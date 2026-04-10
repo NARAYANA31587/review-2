@@ -1,0 +1,15 @@
+com\placement\PlacementApplication.class
+com\placement\controller\ApplicationController.class
+com\placement\controller\JobController.class
+com\placement\model\User$Role.class
+com\placement\repository\UserRepository.class
+com\placement\model\User.class
+com\placement\repository\ApplicationRepository.class
+com\placement\model\Job.class
+com\placement\model\Application.class
+com\placement\controller\StatsController.class
+com\placement\repository\JobRepository.class
+com\placement\controller\UserController.class
+com\placement\config\AppConfig.class
+com\placement\config\CorsConfig.class
+com\placement\controller\AuthController.class
